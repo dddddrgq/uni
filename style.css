@@ -1,0 +1,30 @@
+body{margin:0;background:#ffffff;font-family:Arial,Helvetica,sans-serif;color:#222;line-height:1.5}
+.wrap{width:960px;margin:0 auto;border-collapse:collapse;background:#fff}
+td{vertical-align:top}
+.logo{width:90px;background:#8b0000;padding:10px;color:#fff}
+.name{background:#8b0000;color:#ffffff;padding:10px 20px}
+.name h1,.bhead h1{margin:0;font-size:30px;color:#ffd700}.name p,.bhead p{margin:4px 0 0;color:#fff}
+.cn{color:#ffd700;font-size:18px}
+.nav td.menu{background:#8b0000;text-align:center;border-right:1px solid #8b0000}
+.nav a{display:block;padding:12px 6px;color:#ffffff;text-decoration:none;font-weight:bold;font-size:14px}
+.nav a:hover,.menu.act a{background:#ffd700;color:#8b0000}
+.content{padding:20px 30px}
+h2{color:#8b0000;border-bottom:3px solid #000000;padding-bottom:6px}h3{color:#8b0000}
+.inner{width:100%;border-collapse:collapse}.half{width:50%;padding:0 15px 0 0}
+.cards{width:100%;border-spacing:12px}.cards td{background:#ffffff;border:1px solid #000000;padding:14px;width:33%}
+.data{border-collapse:collapse}.data th,.data td{border:1px solid #000000;padding:8px 12px;text-align:left}
+.data th{background:#8b0000;color:#ffffff}.data tr:nth-child(even) td{background:#ffffff}.full{width:100%}
+.note{font-size:13px;color:#666}.map{border:0;margin-top:8px}
+.form td{padding:7px 10px}.form label{font-weight:bold}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:340px;padding:7px;border:1px solid #999;border-radius:4px;font:inherit}
+button{background:#8b0000;color:#ffffff;border:0;padding:10px 28px;font-size:16px;border-radius:4px;cursor:pointer}button:hover{background:#8b0000}
+.foot,.bfoot{background:#333;color:#ffffff;text-align:center;padding:16px;font-size:14px}
+.foot a,.bfoot a{color:#ffd700}
+/* block layout */
+.bhead{background:#8b0000;padding:10px 20px;overflow:hidden}.bhead img{float:left;margin-right:20px}
+.bnav{background:#8b0000;overflow:hidden}.bnav a{float:left;width:16.66%;box-sizing:border-box;text-align:center;padding:12px 4px;color:#fff;text-decoration:none;font-weight:bold;font-size:14px}
+.bnav a:hover,.bnav a.act{background:#ffd700;color:#8b0000}
+.bmain{padding:20px 30px;overflow:hidden}
+.col{float:left;height:180px;width:30%;margin:0 1.5% 30px;box-sizing:border-box;background:#ffffff;border:1px solid #000000;padding:10px 14px}
+.col2{float:left;width:30%;margin:0 1.5%;background:#8b0000;color:#ffffff;padding:12px;text-align:center;box-sizing:border-box}
+.clear{clear:both}
